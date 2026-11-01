@@ -2,3 +2,4 @@ saved_models/
 .ipynb_checkpoints/
 *.before_eval.ipynb
 *_full.ipynb
+dataset/
